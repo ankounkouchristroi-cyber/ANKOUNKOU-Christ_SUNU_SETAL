@@ -11,8 +11,9 @@ def affichage():
     print("5. Calculer le montant total des abonnements")
     print("6. Optimisation des tournees")     
     print("7. Taux de recyclage")             
-    print("8. Compagne de sensibilisation")     
-    print("9. Quitter")                            
+    print("8. Compagne de sensibilisation")
+    print("9. Points de collecte publics")    
+    print("10. Quitter")                                              
 #ajouter un menage
 def menage():
     abonnements={
